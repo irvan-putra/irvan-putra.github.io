@@ -1,15 +1,18 @@
 {
   "check": "domain",
-  "ran_at": "2026-12-07T17:58:34+07:00",
+  "ran_at": "2026-12-11T00:21:55+07:00",
+  "mode": "full",
   "status": "ok",
   "domain": {
     "domain": "vanipy.com",
-    "status": "ok",
     "https": true,
     "cert_expires": "2027-01-29",
-    "cert_days_left": 52,
+    "cert_days_left": 49,
+    "tls_checked_at": "2026-12-11T00:21:55+07:00",
     "domain_expires": "2027-09-07",
-    "domain_days_left": 274
+    "expiry_checked_at": "2026-12-11T00:21:55+07:00",
+    "domain_days_left": 270,
+    "status": "ok"
   },
   "expected_interval_hours": 168,
   "note": "TLS days-left and RDAP expiry, all public data. Registrar auto-renew state is not visible."
