@@ -29,3 +29,7 @@ Telegram: [irvanipy](https://t.me/irvanipy) admin of [Python Indonesia](https://
 
 
 ---
+
+## Roadmap
+
+- [#2 The scheduled job fires on the hour boundary](https://github.com/irvan-putra/irvan-putra.github.io/issues/2)
