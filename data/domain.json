@@ -1,17 +1,17 @@
 {
   "check": "domain",
-  "ran_at": "2026-12-28T16:20:41+07:00",
+  "ran_at": "2027-01-01T16:37:53+07:00",
   "mode": "tls",
   "status": "ok",
   "domain": {
     "domain": "vanipy.com",
     "https": true,
-    "cert_expires": "2027-01-29",
-    "cert_days_left": 31,
-    "tls_checked_at": "2026-12-28T16:20:41+07:00",
+    "cert_expires": "2027-03-30",
+    "cert_days_left": 88,
+    "tls_checked_at": "2027-01-01T16:37:53+07:00",
     "domain_expires": "2027-09-07",
     "expiry_checked_at": "2026-12-11T00:21:55+07:00",
-    "domain_days_left": 253,
+    "domain_days_left": 249,
     "status": "ok"
   },
   "expected_interval_hours": 168,
